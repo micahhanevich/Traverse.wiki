@@ -1,6 +1,6 @@
 There are a number of performable commands in Traverse. This is an effective list describing each command, and what can be done with it.
 
-_Note: [] lists required args, <> lists optional paremeters._
+_Note: [ ] lists required args, <> lists optional paremeters._
 
 |  Command  |          Parameters          |Debug Only|
 |:---------:|:----------------------------:|:-:|
