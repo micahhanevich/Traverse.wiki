@@ -1,4 +1,5 @@
 # Traverse Wiki
+Welcome to the Traverse Wiki. Use this home page to find any information you need.
 
 ## Releases
 * [Map & Colors Update [0.1.1]](https://github.com/micahhanevich/Traverse/releases/tag/prealpha0.1.1)
