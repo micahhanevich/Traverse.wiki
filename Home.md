@@ -11,4 +11,4 @@ Welcome to the Traverse Wiki. Use this home page to find any information you nee
 
 
 ## Help
-[Commands](https://github.com/micahhanevich/Traverse/wiki/Commands)
+* [Commands](https://github.com/micahhanevich/Traverse/wiki/Commands)
