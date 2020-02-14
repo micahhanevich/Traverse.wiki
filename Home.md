@@ -1,4 +1,4 @@
-
+![Logo](https://repository-images.githubusercontent.com/235472778/8c4af780-3c8d-11ea-8a36-381d839a59dc)
 Welcome to the Traverse Wiki. Use this home page to find any information you need.
 
 ## Releases
