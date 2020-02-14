@@ -4,12 +4,12 @@ _Note: [ ] lists required args, <> lists optional ones._
 
 |  Command  |          Parameters          |Debug Only|
 |:---------:|:----------------------------:|:-:|
-|Help       |N/A                           | N |
-|Where      |N/A                           | N |
-|Map        |MapType                       | N |
-|Go         |Direction                     | N |
-|Set        |Value                         | N |
-|Test       |Test                          | Y |
+|[Help](https://github.com/micahhanevich/Traverse/wiki/Commands#help)       |N/A                           | N |
+|[Where](https://github.com/micahhanevich/Traverse/wiki/Commands#where)      |N/A                           | N |
+|[Map](https://github.com/micahhanevich/Traverse/wiki/Commands#map)        |MapType                       | N |
+|[Go](https://github.com/micahhanevich/Traverse/wiki/Commands#go)         |Direction                     | N |
+|[Set](https://github.com/micahhanevich/Traverse/wiki/Commands#set)        |Value                         | N |
+|[Test](https://github.com/micahhanevich/Traverse/wiki/Commands#test)       |Test                          | Y |
 
 More details for each command below.
 
