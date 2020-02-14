@@ -39,7 +39,7 @@ Sets a background value. **Can cause problems, as changing one value does not ch
 |:---------------:|:-------------------------------------:|:--------------------------------------:|:-----------------------|
 |Txtspd, Textspeed|Slow, S, Normal, N, Fast, F, Instant, I||Sets how fast text scrolls.|
 |Text             |Speed                                  |Slow, S, Normal, N, Fast, F, Instant, I|Sets how fast text scrolls.|
-|History          |*True, *T, *False, *F                  ||Sets if you can see command history.|
+|History          |_True, T, False, F_                    ||Sets if you can see command history.|
 |Debug            |||                                      Toggles Debug Mode on/off.|
 
 ## Test
