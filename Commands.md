@@ -1,6 +1,6 @@
 There are a number of performable commands in Traverse. This is an effective list describing each command, and what can be done with it.
 
-_Note: [ ] lists required args, <> lists optional ones._
+_Note: italicized  indicates optional params._
 
 |  Command  |          Parameters          |Debug Only|
 |:---------:|:----------------------------:|:-:|
@@ -25,25 +25,28 @@ Prints out the map as you've explored so far.
 ## Go
 Moves in one of the cardinal directions. Moves time forward by 3.
 
-Parameters:
-* Go [North, N]
-* Go [South, S]
-* Go [East, E]
-* Go [West, W]
+|Params|Use|
+|:----------:|:--------------------------|
+|North, N    |Moves your character North |
+|South, S    |Moves your character South |
+|East, E     |Moves your character East  |
+|West, W     |Moves your character West  |
 
 ## Set
 Sets a background value. **Can cause problems, as changing one value does not change other needed values for certain operations, which can possibly cause errors or a crash.**
 
-Parameters:
-* Set [Txtspd, Textspeed] [Slow, S, Normal, N, Fast, F, Instant, I]  -  Sets how fast text scrolls.
-* Set [Text] [Speed] [Slow, S, Normal, N, Fast, F, Instant, I]
-* Set [History] <True, T, False, F>                                  -  Sets if you can see command history.
-* Set [Debug]                                                        - Toggles Debug Mode on/off.
+|1st Params|2nd Params|3rd Params|Use|
+|:---------------:|:-------------------------------------:|:--------------------------------------:|:-----------------------|
+|Txtspd, Textspeed|Slow, S, Normal, N, Fast, F, Instant, I||Sets how fast text scrolls.|
+|Text             |Speed                                  |Slow, S, Normal, N, Fast, F, Instant, I|Sets how fast text scrolls.|
+|History          |*True, *T, *False, *F                  ||Sets if you can see command history.|
+|Debug            |||                                      Toggles Debug Mode on/off.|
 
 ## Test
 Tests different functions / methods in the code. **Only available in Debug Mode**
 
-Parameters:
-* Test [Genbiome]                                                    - Tests the genbiome function
-* Test [Gridloc]                                                     - Tests the player's gridloc
-* Test [Debug]                                                       - Tests the Debug Mode
+|Params|Use|
+|:----------:|:--------------------------|
+|Genbiome|Tests the genbiome function|
+|Gridloc|Tests the player's gridloc|
+|Debug|Tests the Debug Mode|
