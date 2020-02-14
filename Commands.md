@@ -1,4 +1,4 @@
-There are a number of performable commands in Traverse. This is an effective list describing each command, and what can be done with it.
+**There are a number of performable commands in Traverse. This is an effective list describing each command, and what can be done with it.**
 
 _Note: italicized  indicates optional params._
 
