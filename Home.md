@@ -1,4 +1,4 @@
-# Traverse Wiki
+
 Welcome to the Traverse Wiki. Use this home page to find any information you need.
 
 ## Releases
